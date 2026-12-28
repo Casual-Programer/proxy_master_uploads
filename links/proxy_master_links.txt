@@ -1,7 +1,6 @@
-# Proxy Master upload - wave A
+# Proxy Master upload - wave B
 # category: general
 # test: http
-# time: 2026-12-28 22:04:12
-# count: 2
-vless://aaaaaaaa-1111-1111-1111-111111111111@wave-a.example:443?security=tls#WAVE-A-1
-trojan://pw@wave-a2.example:443#WAVE-A-2
+# time: 2026-12-28 22:04:18
+# count: 1
+trojan://pw@wave-b.example:443#WAVE-B-1
