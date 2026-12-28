@@ -1,0 +1,6 @@
+# Proxy Master upload - self-test run
+# category: selftest
+# test: speed
+# time: 2026-12-28 17:47:34
+# count: 1
+vless://selftest@127.0.0.1:443?remark=ghselftest
