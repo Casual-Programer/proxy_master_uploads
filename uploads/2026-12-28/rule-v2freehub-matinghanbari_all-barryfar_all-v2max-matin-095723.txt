@@ -1,0 +1,9 @@
+# Proxy Master upload - rule 'v2freehub & MatinGhanbari_All & BarryFar_All & V2Max & Matin'
+# category: rule-v2freehub-matinghanbari_all-barryfar_all-v2max-matin
+# test: speed
+# time: 2026-12-28 09:57:23
+# count: 4
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@136.176.200.18:19999#@v2FreeHub | 🇹🇼
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.47.148.9:19999#@v2FreeHub | 🇯🇵
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.47.148.18:19999?udp=1#@v2FreeHub | 🇯🇵
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.103.207:19999#@v2FreeHub | 🇯🇵
