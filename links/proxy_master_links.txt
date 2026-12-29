@@ -1,6 +1,13 @@
 # Proxy Master upload - rule 'V2Max & Unified & V2FreeHub & MatinGhanbari_All & MatinGhanb'
 # category: rule-v2max-unified-v2freehub-matinghanbari_all-matinghanb
 # test: speed
-# time: 2026-12-29 08:29:24
-# count: 1
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.102.239.195:19999#🇷🇴 239 - RO - SS/AEAD - 19999
+# time: 2026-12-29 08:54:21
+# count: 8
+vless://538193f3-8f09-483f-9a0c-4ee2b2af9d0e@188.114.99.0:443?encryption=none&security=tls&type=ws&host=abibas.nl.eu.org&path=%2Fl33tLhx0SFASG4l9FERJ1g&sni=abibas.nl.eu.org&alpn=http%2F1.1&fp=chrome&dialMode=Decoy222.auto.chatgpt.com#Decoy222 🇱🇺 Luxembourg, Bissen | [BL] | af6db2
+vless://b538377e-c372-414d-bd02-becfed21852f@188.114.99.0:443?encryption=none&security=tls&type=ws&host=shazam.wbciran.com&path=%2FusJ7vui&sni=shazam.wbciran.com&alpn=http%2F1.1&fp=chrome&dialMode=Decoy222.auto.chatgpt.com#Decoy222 🇺🇸 USA | VLESS | WS • TLS 24 | 0ed12c
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4WHY4ZVQ1VEhTN2NpUFVWUHJyVDZUYmhRa0pQcDFWak4yQm0ycW5DUUZicHdKQUEySHJCa1dESzlrNW9hQVlpcHpEVDNFcHZYV1FCMmh6UExoVzI4WTFFc3ExYmtZMnY@wiki.funnyzauber.monster:45341#🇺🇸 29 - US - SS/AEAD - 45341
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4WHY4ZVQ1VEhTN2NpUFVWUHJyVDZUYmhRa0pQcDFWak4yQm0ycW5DUUZicHdKQUEySHJCa1dESzlrNW9hQVlpcHpEVDNFcHZYV1FCMmh6UExoVzI4WTFFc3ExYmtZMnY@174.140.226.228:45341#🇺🇸 30 - US - SS/AEAD - 45341
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpER2p0VjYzYVBXM0U@67.220.73.247:443#🇺🇸 54 - US - SS/AEAD - 443
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpYZDRHOXhuN0FnVDg4bXNDWUM5TVpmYXZNVXFkM2RXRk5BdnN3aTZLZmFEOVljZXhwdE1iUG40Y1NFQ0VNekRndkFNb21BV0pIeXdlcUplcjk5c3NNVllHSDZUSzhrNGM@216.172.144.199:40643#🇺🇸 68 - US - SS/AEAD - 40643
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpuY0lrdWJtb0RHc2xBQQ@208.69.78.133:443#🇨🇭 104 - CH - SS/AEAD - 443
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@193.29.139.235:443#🇳🇱 112 - NL - SS/AEAD - 443
